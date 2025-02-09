@@ -1,0 +1,52 @@
+{
+    "name": "aipowerup",
+    "description": "CLI tools for AI Coding",
+    "keywords": [
+        "cursor",
+        "tools",
+        "ai",
+        "assistant"
+    ],
+    "version": "0.1.0",
+    "type": "module",
+    "main": "./dist/index.mjs",
+    "bin": {
+        "aipowerup": "./dist/index.js"
+    },
+    "scripts": {
+        "build": "tsc -build",
+        "prepublish": "npm run lint && npm run build"
+    },
+    "files": [
+        "package.json",
+        "dist",
+        "README.md"
+    ],
+    "author": "mike-grant",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/mike-grant/aipowerup.git"
+    },
+    "homepage": "https://github.com/mike-grant/aipowerup#readme",
+    "bugs": {
+        "url": "https://github.com/mike-grant/aipowerup/issues"
+    },
+    "devDependencies": {
+        "@types/node": "^22.13.1",
+        "@typescript-eslint/eslint-plugin": "^8.23.0",
+        "@typescript-eslint/parser": "^8.23.0",
+        "eslint": "^9.19.0",
+        "typescript": "^5.7.3"
+    },
+    "dependencies": {
+        "commander": "^11.0.0",
+        "axios": "^1.6.0",
+        "dotenv": "16.4.7",
+        "zod": "3.24.1"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+}
